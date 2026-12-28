@@ -25,6 +25,10 @@ A desktop companion for the Palm Zire 21 handheld on Linux and macOS.
 
 Instructions will be added with the first release.
 
+- run corresponding setup shell code
+- python3 corresponding Python code
+
+
 ## Related projects
 
 - [pilot-link](https://github.com/jichu4n/pilot-link): command-line tools for communicating with Palm devices
