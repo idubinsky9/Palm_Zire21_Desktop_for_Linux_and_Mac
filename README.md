@@ -26,7 +26,7 @@ A desktop companion for the Palm Zire 21 handheld on Linux and macOS.
 Instructions will be added with the first release.
 
 - run corresponding setup shell code
-- python3 <corresponding Python code>
+- python3 corresponding Python code
 
 
 ## Related projects
