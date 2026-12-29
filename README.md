@@ -5,7 +5,6 @@ Palm Zire 21 Desktop for Linux and Mac
 
 A desktop companion for the Palm Zire 21 handheld on Linux and macOS.
 
-> **Status: early stage.** No code has been published yet. This page describes the project’s goals.
 
 ## Goals
 
@@ -23,10 +22,8 @@ A desktop companion for the Palm Zire 21 handheld on Linux and macOS.
 
 ## Installation
 
-Instructions will be added with the first release.
-
-- run corresponding setup shell code
-- python3 corresponding Python code
+- run "corresponding setup shell code"
+- run "python3 corresponding Python code"
 
 
 ## Related projects
